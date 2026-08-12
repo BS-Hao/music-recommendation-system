@@ -1,0 +1,22 @@
+{
+  "loss": 5.363437921173719,
+  "item_loss": 7.469220503982233,
+  "style_loss": 3.8760301492652114,
+  "mood_loss": 3.959338293270189,
+  "combo_loss": 6.644184205969986,
+  "all_samples": 3920,
+  "seen_samples": 1847,
+  "seen_target_coverage": 0.4711734693877551,
+  "seen_item_hit_at_1_micro": 0.3546291283161884,
+  "seen_style_hit_at_1_micro": 0.7726042230644288,
+  "seen_mood_hit_at_1_micro": 0.49810503519220356,
+  "seen_joint_hit_at_1_micro": 0.45695722793719545,
+  "seen_item_hit_at_5_micro": 0.39577693557119653,
+  "seen_joint_hit_at_5_micro": 0.4780725500812128,
+  "seen_item_hit_at_1_macro": 0.35342422454923605,
+  "seen_style_hit_at_1_macro": 0.7338127495661159,
+  "seen_mood_hit_at_1_macro": 0.4779605106582081,
+  "seen_joint_hit_at_1_macro": 0.4429558126212834,
+  "seen_item_hit_at_5_macro": 0.3997299471488427,
+  "seen_joint_hit_at_5_macro": 0.4612982197196843
+}

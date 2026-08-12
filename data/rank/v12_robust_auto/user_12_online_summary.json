@@ -1,0 +1,13 @@
+{
+  "validation_choice": {
+    "field": "margin",
+    "threshold": 0.0013067126274108887,
+    "direction": "ge",
+    "use_ratio": 1.0,
+    "hits": 190,
+    "joint": 0.6188925081433225
+  },
+  "feature_count": 225,
+  "validation_oof_queries": 307,
+  "test_use_ratio": 1.0
+}

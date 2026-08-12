@@ -1,0 +1,190 @@
+{
+  "data_source": "D:\\benteng-song\\data\\IVI_data_music\\all_users_music_history.csv",
+  "source_files": [
+    "D:\\benteng-song\\data\\IVI_data_music\\all_users_music_history.csv"
+  ],
+  "config": {
+    "train_ratio": 0.7,
+    "val_ratio": 0.15,
+    "min_played_seconds": 15.0,
+    "min_play_ratio": 0.1,
+    "min_user_events": 3,
+    "min_context_events": 1,
+    "recent_history_n": 50,
+    "recent_decay": 0.93,
+    "long_profile_weight": 0.35,
+    "recent_profile_weight": 0.65,
+    "small_history_threshold": 50,
+    "medium_history_threshold": 200,
+    "low_personal_weight": 0.2,
+    "medium_personal_weight": 0.5,
+    "high_personal_weight": 0.8,
+    "weight_combo_profile": 0.6,
+    "weight_song_frequency": 0.25,
+    "weight_song_recency": 0.15,
+    "song_recency_decay": 0.97,
+    "top_k": 50,
+    "max_songs_per_combo": 20,
+    "splits": [
+      "train",
+      "val",
+      "test"
+    ],
+    "max_samples_per_split": 0
+  },
+  "split_summary": [
+    {
+      "user_id": 1,
+      "total_events": 1544,
+      "train_events": 1080,
+      "val_events": 232,
+      "test_events": 232
+    },
+    {
+      "user_id": 2,
+      "total_events": 2093,
+      "train_events": 1465,
+      "val_events": 314,
+      "test_events": 314
+    },
+    {
+      "user_id": 3,
+      "total_events": 939,
+      "train_events": 657,
+      "val_events": 141,
+      "test_events": 141
+    },
+    {
+      "user_id": 4,
+      "total_events": 138,
+      "train_events": 96,
+      "val_events": 21,
+      "test_events": 21
+    },
+    {
+      "user_id": 5,
+      "total_events": 2650,
+      "train_events": 1854,
+      "val_events": 398,
+      "test_events": 398
+    },
+    {
+      "user_id": 6,
+      "total_events": 616,
+      "train_events": 431,
+      "val_events": 92,
+      "test_events": 93
+    },
+    {
+      "user_id": 7,
+      "total_events": 45,
+      "train_events": 31,
+      "val_events": 7,
+      "test_events": 7
+    },
+    {
+      "user_id": 8,
+      "total_events": 3693,
+      "train_events": 2585,
+      "val_events": 554,
+      "test_events": 554
+    },
+    {
+      "user_id": 9,
+      "total_events": 2613,
+      "train_events": 1829,
+      "val_events": 392,
+      "test_events": 392
+    },
+    {
+      "user_id": 10,
+      "total_events": 1937,
+      "train_events": 1355,
+      "val_events": 291,
+      "test_events": 291
+    },
+    {
+      "user_id": 11,
+      "total_events": 1762,
+      "train_events": 1233,
+      "val_events": 264,
+      "test_events": 265
+    },
+    {
+      "user_id": 12,
+      "total_events": 5199,
+      "train_events": 3639,
+      "val_events": 780,
+      "test_events": 780
+    },
+    {
+      "user_id": 13,
+      "total_events": 2836,
+      "train_events": 1985,
+      "val_events": 425,
+      "test_events": 426
+    },
+    {
+      "user_id": 14,
+      "total_events": 39,
+      "train_events": 27,
+      "val_events": 6,
+      "test_events": 6
+    }
+  ],
+  "metrics": {
+    "train": {
+      "expected_samples": 18253,
+      "scored_samples": 18253,
+      "query_coverage": 1.0,
+      "style_hit_at_1": 0.7155536076261436,
+      "mood_hit_at_1": 0.28663781296225277,
+      "joint_hit_at_1": 0.2329480085465403,
+      "exact_item_hit_at_1": 0.003615843970854106,
+      "mean_candidate_count": 49.007724757574096,
+      "joint_recall_at_10": 0.41653426833945106,
+      "exact_item_recall_at_10": 0.030186818605160797,
+      "joint_recall_at_20": 0.5204623897441516,
+      "exact_item_recall_at_20": 0.07242645044650195,
+      "joint_recall_at_50": 0.7577932394674848,
+      "exact_item_recall_at_50": 0.16583575302689968
+    },
+    "val": {
+      "expected_samples": 3917,
+      "scored_samples": 3917,
+      "query_coverage": 1.0,
+      "style_hit_at_1": 0.6829206025019148,
+      "mood_hit_at_1": 0.24534082205769722,
+      "joint_hit_at_1": 0.19377074291549656,
+      "exact_item_hit_at_1": 0.004340056165432729,
+      "mean_candidate_count": 49.93311207556804,
+      "joint_recall_at_10": 0.4010722491702834,
+      "exact_item_recall_at_10": 0.02629563441409242,
+      "joint_recall_at_20": 0.4827674240490171,
+      "exact_item_recall_at_20": 0.05769721725810569,
+      "joint_recall_at_50": 0.7069185601225427,
+      "exact_item_recall_at_50": 0.14398774572376818
+    },
+    "test": {
+      "expected_samples": 3920,
+      "scored_samples": 3920,
+      "query_coverage": 1.0,
+      "style_hit_at_1": 0.7122448979591837,
+      "mood_hit_at_1": 0.27474489795918366,
+      "joint_hit_at_1": 0.2163265306122449,
+      "exact_item_hit_at_1": 0.004591836734693878,
+      "mean_candidate_count": 49.95229591836735,
+      "joint_recall_at_10": 0.41989795918367345,
+      "exact_item_recall_at_10": 0.047704081632653064,
+      "joint_recall_at_20": 0.5191326530612245,
+      "exact_item_recall_at_20": 0.12193877551020409,
+      "joint_recall_at_50": 0.7653061224489796,
+      "exact_item_recall_at_50": 0.2413265306122449
+    }
+  },
+  "output_files": {
+    "train": "D:\\benteng-song\\data\\out\\user_profile_recall\\user_profile_recall_train.csv",
+    "val": "D:\\benteng-song\\data\\out\\user_profile_recall\\user_profile_recall_val.csv",
+    "test": "D:\\benteng-song\\data\\out\\user_profile_recall\\user_profile_recall_test.csv"
+  }
+}

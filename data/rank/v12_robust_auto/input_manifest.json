@@ -1,0 +1,6 @@
+{
+  "train": "D:\\benteng-song\\data\\recall_and_candicate_pool\\candidate_pool\\candidate_pool_train.csv",
+  "val": "D:\\benteng-song\\data\\recall_and_candicate_pool\\candidate_pool\\candidate_pool_val.csv",
+  "test": "D:\\benteng-song\\data\\recall_and_candicate_pool\\candidate_pool\\candidate_pool_test.csv",
+  "history": "D:\\benteng-song\\data\\IVI_data_music\\all_users_music_history.csv"
+}

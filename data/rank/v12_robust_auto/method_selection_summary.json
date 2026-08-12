@@ -1,0 +1,16 @@
+{
+  "selection_uses_test_labels": false,
+  "users": 7,
+  "selected_method_counts": {
+    "item_transition": 3,
+    "item_recent": 2,
+    "context4_recent": 1,
+    "online_ltr_gated": 1
+  },
+  "parameters": {
+    "min_advanced_gain": 0.005,
+    "max_recent_drop": 0.03,
+    "max_min_fold_drop": 0.05,
+    "min_advanced_coverage": 0.05
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "search_root": "D:\\benteng-song\\data\\out",
+  "output_dir": "D:\\benteng-song\\data\\out\\candidate_pool",
+  "config": {
+    "splits": [
+      "train",
+      "val",
+      "test"
+    ],
+    "routes": [
+      "embedding",
+      "profile",
+      "hot_time",
+      "gru"
+    ],
+    "route_policy": "intersection",
+    "chunk_rows": 200000,
+    "missing_rank_value": 999,
+    "users": [],
+    "strict_metadata": true
+  },
+  "discovered_files": {
+    "train": {
+      "embedding": "D:\\benteng-song\\data\\out\\embedding_recall\\embedding_recall_train.csv",
+      "profile": "D:\\benteng-song\\data\\out\\user_profile_recall\\user_profile_recall_train.csv",
+      "hot_time": "D:\\benteng-song\\data\\out\\hot_time_recall\\hot_time_song_recall_train.csv",
+      "gru": "D:\\benteng-song\\data\\out\\gru_recall\\gru_recall_train.csv"
+    },
+    "val": {
+      "embedding": "D:\\benteng-song\\data\\out\\embedding_recall\\embedding_recall_val.csv",
+      "profile": "D:\\benteng-song\\data\\out\\user_profile_recall\\user_profile_recall_val.csv",
+      "hot_time": "D:\\benteng-song\\data\\out\\hot_time_recall\\hot_time_song_recall_val.csv",
+      "gru": "D:\\benteng-song\\data\\out\\gru_recall\\gru_recall_val.csv"
+    },
+    "test": {
+      "embedding": "D:\\benteng-song\\data\\out\\embedding_recall\\embedding_recall_test.csv",
+      "profile": "D:\\benteng-song\\data\\out\\user_profile_recall\\user_profile_recall_test.csv",
+      "hot_time": "D:\\benteng-song\\data\\out\\hot_time_recall\\hot_time_song_recall_test.csv",
+      "gru": "D:\\benteng-song\\data\\out\\gru_recall\\gru_recall_test.csv"
+    }
+  },
+  "active_routes_by_split": {
+    "train": [
+      "embedding",
+      "profile",
+      "hot_time",
+      "gru"
+    ],
+    "val": [
+      "embedding",
+      "profile",
+      "hot_time",
+      "gru"
+    ],
+    "test": [
+      "embedding",
+      "profile",
+      "hot_time",
+      "gru"
+    ]
+  },
+  "split_summaries": {
+    "train": {
+      "samples": 18253,
+      "candidate_rows": 2850705,
+      "mean_candidates": 156.177340711116,
+      "median_candidates": 159.0,
+      "p95_candidates": 172.0,
+      "max_candidates": 191,
+      "joint_candidate_coverage": 0.9997808579411603,
+      "exact_item_candidate_coverage": 0.988330685366789,
+      "output_file": "D:\\benteng-song\\data\\out\\candidate_pool\\candidate_pool_train.csv",
+      "active_routes": [
+        "embedding",
+        "profile",
+        "hot_time",
+        "gru"
+      ],
+      "input_rows_by_route": {
+        "embedding": 912650,
+        "profile": 894538,
+        "hot_time": 880542,
+        "gru": 911374
+      },
+      "output_rows": 2850705,
+      "route_count_distribution": {
+        "1": 2202416,
+        "2": 553491,
+        "3": 89486,
+        "4": 5312
+      },
+      "metadata_conflicts": {
+        "mood_tag": 4876,
+        "style_tag": 309
+      }
+    },
+    "val": {
+      "samples": 3917,
+      "candidate_rows": 631188,
+      "mean_candidates": 161.14066887924432,
+      "median_candidates": 163.0,
+      "p95_candidates": 177.0,
+      "max_candidates": 190,
+      "joint_candidate_coverage": 0.815675261679857,
+      "exact_item_candidate_coverage": 0.3673729895328057,
+      "output_file": "D:\\benteng-song\\data\\out\\candidate_pool\\candidate_pool_val.csv",
+      "active_routes": [
+        "embedding",
+        "profile",
+        "hot_time",
+        "gru"
+      ],
+      "input_rows_by_route": {
+        "embedding": 195850,
+        "profile": 195588,
+        "hot_time": 195111,
+        "gru": 195554
+      },
+      "output_rows": 631188,
+      "route_count_distribution": {
+        "1": 499133,
+        "2": 113476,
+        "3": 18298,
+        "4": 281
+      },
+      "metadata_conflicts": {
+        "style_tag": 89,
+        "mood_tag": 559
+      }
+    },
+    "test": {
+      "samples": 3920,
+      "candidate_rows": 646715,
+      "mean_candidates": 164.9783163265306,
+      "median_candidates": 166.0,
+      "p95_candidates": 179.0,
+      "max_candidates": 193,
+      "joint_candidate_coverage": 0.8290816326530612,
+      "exact_item_candidate_coverage": 0.400765306122449,
+      "output_file": "D:\\benteng-song\\data\\out\\candidate_pool\\candidate_pool_test.csv",
+      "active_routes": [
+        "embedding",
+        "profile",
+        "hot_time",
+        "gru"
+      ],
+      "input_rows_by_route": {
+        "embedding": 196000,
+        "profile": 195813,
+        "hot_time": 195242,
+        "gru": 195704
+      },
+      "output_rows": 646715,
+      "route_count_distribution": {
+        "1": 526247,
+        "2": 105142,
+        "3": 15076,
+        "4": 250
+      },
+      "metadata_conflicts": {
+        "style_tag": 80,
+        "mood_tag": 807
+      }
+    }
+  }
+}

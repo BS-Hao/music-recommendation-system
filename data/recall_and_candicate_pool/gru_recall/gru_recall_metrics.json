@@ -1,0 +1,163 @@
+{
+  "data_source": "D:\\benteng-song\\data\\IVI_data_music\\all_users_music_history.csv",
+  "checkpoint": "D:\\benteng-song\\data\\out\\gru_recall\\best_model.pt",
+  "train_gru": "D:\\benteng-song\\GRU\\train_gru.py",
+  "device": "cuda",
+  "top_k": 50,
+  "batch_size": 128,
+  "split_summary": [
+    {
+      "user_id": 1,
+      "total_events": 1544,
+      "train_events": 1080,
+      "val_events": 232,
+      "test_events": 232
+    },
+    {
+      "user_id": 2,
+      "total_events": 2093,
+      "train_events": 1465,
+      "val_events": 314,
+      "test_events": 314
+    },
+    {
+      "user_id": 3,
+      "total_events": 939,
+      "train_events": 657,
+      "val_events": 141,
+      "test_events": 141
+    },
+    {
+      "user_id": 4,
+      "total_events": 138,
+      "train_events": 96,
+      "val_events": 21,
+      "test_events": 21
+    },
+    {
+      "user_id": 5,
+      "total_events": 2650,
+      "train_events": 1854,
+      "val_events": 398,
+      "test_events": 398
+    },
+    {
+      "user_id": 6,
+      "total_events": 616,
+      "train_events": 431,
+      "val_events": 92,
+      "test_events": 93
+    },
+    {
+      "user_id": 7,
+      "total_events": 45,
+      "train_events": 31,
+      "val_events": 7,
+      "test_events": 7
+    },
+    {
+      "user_id": 8,
+      "total_events": 3693,
+      "train_events": 2585,
+      "val_events": 554,
+      "test_events": 554
+    },
+    {
+      "user_id": 9,
+      "total_events": 2613,
+      "train_events": 1829,
+      "val_events": 392,
+      "test_events": 392
+    },
+    {
+      "user_id": 10,
+      "total_events": 1937,
+      "train_events": 1355,
+      "val_events": 291,
+      "test_events": 291
+    },
+    {
+      "user_id": 11,
+      "total_events": 1762,
+      "train_events": 1233,
+      "val_events": 264,
+      "test_events": 265
+    },
+    {
+      "user_id": 12,
+      "total_events": 5199,
+      "train_events": 3639,
+      "val_events": 780,
+      "test_events": 780
+    },
+    {
+      "user_id": 13,
+      "total_events": 2836,
+      "train_events": 1985,
+      "val_events": 425,
+      "test_events": 426
+    },
+    {
+      "user_id": 14,
+      "total_events": 39,
+      "train_events": 27,
+      "val_events": 6,
+      "test_events": 6
+    }
+  ],
+  "metrics": {
+    "train": {
+      "expected_samples": 18253,
+      "scored_samples": 18253,
+      "query_coverage": 1.0,
+      "style_hit_at_1": 0.9848244124253548,
+      "mood_hit_at_1": 0.9603352873500246,
+      "joint_hit_at_1": 0.9578151536733688,
+      "exact_item_hit_at_1": 0.7606968717471101,
+      "mean_candidate_count": 49.930093683230155,
+      "joint_recall_at_10": 0.9786336492631348,
+      "exact_item_recall_at_10": 0.9322851038185503,
+      "joint_recall_at_20": 0.9843861283076755,
+      "exact_item_recall_at_20": 0.959568290144086,
+      "joint_recall_at_50": 0.9916726017640936,
+      "exact_item_recall_at_50": 0.9829617049252177
+    },
+    "val": {
+      "expected_samples": 3917,
+      "scored_samples": 3917,
+      "query_coverage": 1.0,
+      "style_hit_at_1": 0.7107480214449834,
+      "mood_hit_at_1": 0.35613990298697984,
+      "joint_hit_at_1": 0.3191217768700536,
+      "exact_item_hit_at_1": 0.2333418432473832,
+      "mean_candidate_count": 49.92443196323717,
+      "joint_recall_at_10": 0.33954557058973706,
+      "exact_item_recall_at_10": 0.2591268828184835,
+      "joint_recall_at_20": 0.35665049782997194,
+      "exact_item_recall_at_20": 0.26831758999234107,
+      "joint_recall_at_50": 0.3852438090375287,
+      "exact_item_recall_at_50": 0.2792953791166709
+    },
+    "test": {
+      "expected_samples": 3920,
+      "scored_samples": 3920,
+      "query_coverage": 1.0,
+      "style_hit_at_1": 0.7033163265306123,
+      "mood_hit_at_1": 0.29591836734693877,
+      "joint_hit_at_1": 0.2510204081632653,
+      "exact_item_hit_at_1": 0.16709183673469388,
+      "mean_candidate_count": 49.92448979591837,
+      "joint_recall_at_10": 0.275765306122449,
+      "exact_item_recall_at_10": 0.19260204081632654,
+      "joint_recall_at_20": 0.29642857142857143,
+      "exact_item_recall_at_20": 0.2017857142857143,
+      "joint_recall_at_50": 0.33698979591836736,
+      "exact_item_recall_at_50": 0.2209183673469388
+    }
+  },
+  "output_files": {
+    "train": "D:\\benteng-song\\data\\out\\gru_recall\\gru_recall_train.csv",
+    "val": "D:\\benteng-song\\data\\out\\gru_recall\\gru_recall_val.csv",
+    "test": "D:\\benteng-song\\data\\out\\gru_recall\\gru_recall_test.csv"
+  }
+}

@@ -1,0 +1,118 @@
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+
+# =========================
+# IDE
+# =========================
+.idea/
+.vscode/
+
+# =========================
+# Virtual environment
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Raw dataset
+# =========================
+data/IVI_data_music/
+
+# =========================
+# Local pretrained model
+# =========================
+m3e-base/
+
+# =========================
+# Model checkpoints
+# =========================
+*.pth
+*.pt
+*.ckpt
+*.joblib
+
+# ============================================================
+# Large candidate pool files
+# train / val / test 都很大，不上传
+# ============================================================
+data/recall_and_candicate_pool/candidate_pool/candidate_pool_*.csv
+
+# ============================================================
+# Large extracted ranking candidates
+# 整个目录都是大规模候选数据，不上传
+# ============================================================
+data/rank/v12_robust_auto/extracted_candidates/
+
+# ============================================================
+# Large Hot-Time recall outputs
+# hot_time_song_recall train/val/test 都超过 30 MB
+#
+# hot_time_combo_recall_test.csv 只有约 3.9 MB，会保留
+# ============================================================
+data/recall_and_candicate_pool/hot_time_recall/hot_time_song_recall_*.csv
+
+# ============================================================
+# Large user-profile recall outputs
+# train / val / test 都超过 30 MB
+# ============================================================
+data/recall_and_candicate_pool/user_profile_recall/user_profile_recall_*.csv
+
+# ============================================================
+# Large GRU recall outputs
+# train / val / test 都超过 30 MB
+#
+# metrics、training_history 等小文件仍保留
+# ============================================================
+data/recall_and_candicate_pool/gru_recall/gru_recall_train.csv
+data/recall_and_candicate_pool/gru_recall/gru_recall_val.csv
+data/recall_and_candicate_pool/gru_recall/gru_recall_test.csv
+
+# ============================================================
+# Large embedding recall outputs
+# train / val / test 都超过 30 MB
+# ============================================================
+data/recall_and_candicate_pool/embedding_recall/embedding_recall_train.csv
+data/recall_and_candicate_pool/embedding_recall/embedding_recall_val.csv
+data/recall_and_candicate_pool/embedding_recall/embedding_recall_test.csv
+
+# ============================================================
+# Large generated song embedding
+# 44 MB，不上传
+#
+# 注意：没有写 *.npy
+# 所以 2.17 MB 的 item_embeddings.npy 仍然可以上传
+# ============================================================
+data/embedding/song_embedding_m3e_base.npy
+
+# =========================
+# Cache / temporary files
+# =========================
+*.pkl
+*.pickle
+*.log
+.cache/
+
+# =========================
+# Archives
+# =========================
+*.zip
+*.rar
+*.7z
+
+# =========================
+# Secrets / local environment
+# =========================
+.env
+.env.*
+secrets.*
+
+# =========================
+# Windows / macOS
+# =========================
+Thumbs.db
+desktop.ini
+.DS_Store

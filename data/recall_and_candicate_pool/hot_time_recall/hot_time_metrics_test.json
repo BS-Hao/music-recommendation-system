@@ -1,0 +1,14 @@
+{
+  "samples": 3920,
+  "known_combo_coverage": 0.9987244897959183,
+  "style_hit_at_1": 0.7196428571428571,
+  "mood_hit_at_1": 0.27653061224489794,
+  "joint_hit_at_1": 0.22474489795918368,
+  "joint_hit_at_3": 0.5091836734693878,
+  "joint_hit_at_5": 0.6372448979591837,
+  "song_joint_hit_at_1": 0.22831632653061223,
+  "song_joint_recall_at_10": 0.2642857142857143,
+  "song_joint_recall_at_20": 0.275765306122449,
+  "song_joint_recall_at_50": 0.498469387755102,
+  "mean_song_candidate_count": 49.80663265306122
+}
