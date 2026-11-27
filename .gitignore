@@ -116,3 +116,6 @@ secrets.*
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Keep CSV data and generated results local.
+*.[cC][sS][vV]
